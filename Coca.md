@@ -1,0 +1,1 @@
+https://logodownload.org/wp-content/uploads/2014/04/coca-cola-logo-0-1536x1536.png
